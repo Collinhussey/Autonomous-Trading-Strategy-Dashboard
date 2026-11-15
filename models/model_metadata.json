@@ -1,13 +1,14 @@
 {
   "selected_features": [
-    "Return_5d",
-    "Vol_Ratio",
-    "MACD",
     "RSI",
-    "VWAP_Dev",
-    "ATR_Pct",
+    "MACD",
+    "Dist_SMA50",
     "Return_1d",
-    "Volume_Ratio"
+    "Return_5d",
+    "OBV_Momentum",
+    "VWAP_Dev",
+    "BB_PctB",
+    "Vol_Ratio"
   ],
   "all_features": [
     "RSI",
@@ -26,22 +27,22 @@
     "BB_PctB",
     "Vol_Ratio"
   ],
-  "training_date": "2026-11-08T23:38:33.278333",
-  "training_samples": 484222,
+  "training_date": "2026-11-15T23:58:54.837097",
+  "training_samples": 477350,
   "xgboost_version": "2.0.3",
   "prediction_stats": {
-    "mean": 0.0006964876665733755,
-    "std": 0.0020484663546085358,
-    "min": -0.0644802451133728,
-    "max": 0.14483891427516937,
+    "mean": 0.000719868578016758,
+    "std": 0.001985043054446578,
+    "min": -0.08982345461845398,
+    "max": 0.22998829185962677,
     "expected_range": [
       -0.1,
       0.1
     ]
   },
   "cv_metrics": {
-    "avg_rmse": 0.021697800215565135,
-    "avg_dir_accuracy": 0.5081000706293446,
-    "avg_spearman": 0.0156658082031947
+    "avg_rmse": 0.021762268655329382,
+    "avg_dir_accuracy": 0.508074612232585,
+    "avg_spearman": 0.01571392235658311
   }
 }
