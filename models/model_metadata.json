@@ -3,13 +3,10 @@
     "RSI",
     "MACD",
     "MACD_signal",
-    "MACD_hist",
     "Dist_SMA50",
-    "Dist_SMA200",
     "Return_1d",
     "Return_5d",
     "VWAP_Dev",
-    "ATR_Pct",
     "BB_PctB",
     "Vol_Ratio"
   ],
@@ -30,22 +27,22 @@
     "BB_PctB",
     "Vol_Ratio"
   ],
-  "training_date": "2026-12-07T01:50:50.199829",
-  "training_samples": 471176,
+  "training_date": "2026-12-14T08:59:49.509004",
+  "training_samples": 473236,
   "xgboost_version": "2.0.3",
   "prediction_stats": {
-    "mean": 0.0007089252467267215,
-    "std": 0.002106094267219305,
-    "min": -0.0961412861943245,
-    "max": 0.1843155324459076,
+    "mean": 0.0006734992493875325,
+    "std": 0.002032396150752902,
+    "min": -0.19739492237567902,
+    "max": 0.21900607645511627,
     "expected_range": [
       -0.1,
       0.1
     ]
   },
   "cv_metrics": {
-    "avg_rmse": 0.0220104863002964,
-    "avg_dir_accuracy": 0.5082453615861656,
-    "avg_spearman": 0.015260470264745507
+    "avg_rmse": 0.022028205520441352,
+    "avg_dir_accuracy": 0.5065042093518614,
+    "avg_spearman": 0.013425524029313435
   }
 }
